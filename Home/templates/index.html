@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nefrontec</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}" />
+</head>
+<body>
+  <nav class="navbar">
+    <button class="menu-toggle" id="menuToggle">&#9776;</button>
+    <h1 class="logo">Nefrontec</h1>
+    <a href="{{ url_for('main.login') }}">Login</a>
+  </nav>
+
+  <div class="side-menu" id="sideMenu">
+    <button class="close-menu" id="closeMenu">&times;</button>
+    <ul>
+      <li><a href="#">Usuário</a></li>
+      <li><a href="#">Meu prontuário</a></li>
+      <li><a href="#">Receituário online</a></li>
+      <li><a href="#">Emitir um alerta médico</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- Conteúdo principal -->
+    <div class="slider">
+      <div class="slides">
+        <input type="radio" name="radio-btn" id="radio1">
+        <input type="radio" name="radio-btn" id="radio2">
+        <input type="radio" name="radio-btn" id="radio3">
+        <input type="radio" name="radio-btn" id="radio4">
+
+        <div class="slide first">
+          <img src="{{ url_for('static', filename='imagens/1baleia.jpg') }}" alt="Baleia"/>
+        </div>
+        <div class="slide">
+          <img src="{{ url_for('static', filename='imagens/2coala.jpg') }}" alt="Coala"/>       
+        </div>   
+        <div class="slide">
+          <img src="{{ url_for('static', filename='imagens/3tigre.jpg') }}" alt="Tigre"/>
+        </div>    
+        <div class="slide">
+          <img src="{{ url_for('static', filename='imagens/4pinguim.jpg') }}" alt="Pinguim"/>    
+        </div> 
+          
+        <div class="navigation-auto">
+          <div class="auto-btn1"></div>
+          <div class="auto-btn2"></div>
+          <div class="auto-btn3"></div>
+          <div class="auto-btn4"></div>
+        </div>
+      </div>
+
+      <div class="manual-navigation">
+        <label for="radio1" class="manual-btn"></label>
+        <label for="radio2" class="manual-btn"></label>
+        <label for="radio3" class="manual-btn"></label>
+        <label for="radio4" class="manual-btn"></label>
+      </div>
+    </div>
+
+    <!-- Botões com imagem -->
+    <div class="buttonconsulta">
+      <a href="teleconsulta.html">
+        <img src="{{ url_for('static', filename='imagens/botaoteleconsulta.png') }}" alt="primeirobotao"/>
+      </a>
+    </div>
+
+    <div class="buttonalerta">
+      <a href="chamadodealerta.html">
+        <img src="{{ url_for('static', filename='imagens/botaoalerta.png') }}" alt="segundobotao"/>
+      </a>
+    </div>
+
+    <div class="buttonsobre">
+      <a href="chamadodealerta.html">
+        <img src="{{ url_for('static', filename='imagens/botaosobre.png') }}" alt="terceirobotao"/>
+      </a>
+    </div>
+  </main>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const sideMenu = document.getElementById('sideMenu');
+    const closeMenu = document.getElementById('closeMenu');
+
+    menuToggle.addEventListener('click', () => {
+      sideMenu.classList.add('open');
+    });
+
+    closeMenu.addEventListener('click', () => {
+      sideMenu.classList.remove('open');
+    });
+  </script>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+    <!-- Tab Bar -->
+  <div class="tab-bar">
+    <div class="user-info">
+      <div class="user-icon"></div>
+      <span class="user-email">testeteorico@email.com</span>
+    </div>
+    <form action="{{ url_for('main.logout') }}">
+      <button type="submit" class="logout-button">Logout</button>
+    </form>
+  </div>
+
+</body>
+</html>
