@@ -1,11 +1,16 @@
-## Nefrontec_Homepage
+## Desenvolvedores
 
-Telas do menu principal da aplicação
+Lucas de Hollanda | Tech Lead
+LinkedIn: https://www.linkedin.com/in/lucas-de-hollanda-a41294342/
+GitHub: **@hollanda04**
 
-Desenvolvido por:
-@hollanda04
-@AnataWom
-@CComCess
+Thiago Inácio
+LinkedIn: https://www.linkedin.com/in/thiago-in%C3%A1cio-60504b35b/
+GitHub: **@AnataWom**
+
+César Augusto
+LinkedIn: www.linkedin.com/in/césar-augusto-de-araújo-gadêlha-87628635b
+LinkedIn: **@CComCess**
 
 ## Uso do Docker no Projeto
 
